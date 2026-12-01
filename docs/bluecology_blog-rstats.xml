@@ -10,7 +10,48 @@
 <atom:link href="https://www.seascapemodels.org/bluecology_blog-rstats.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.8.25</generator>
-<lastBuildDate>Thu, 05 Nov 2026 13:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 13:00:00 GMT</lastBuildDate>
+<item>
+  <title>Testing the paper2agent tool</title>
+  <link>https://www.seascapemodels.org/posts/2026-12-01-testing-the-paper2agent-tool/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>I was curious but skeptical when I saw this new <a href="https://github.com/jmiao24/Paper2Agent">paper2agent</a> tool got published in Nature.</p>
+<p>The tool promises to do what it says - turn a peer reviewed paper of your choice into an AI agent. The main application would be data analysis methods papers, where you want to turn a new analysis workflow into a chattable agent.</p>
+<p>I haven’t found it worthwhile to invest time in developing bespoke scientific AI agents. Basically, my experience is that benefits I get from a bespoke data analysis agent are quickly superseded by new innovations in LLMs and generic harnesses like Claude Code.</p>
+<p>But I wanted to know what the fuss for paper2agent was about, it’s published in Nature after all.</p>
+<p>So I gave it a go on replicating an analysis <a href="https://www.sciencedirect.com/science/article/pii/S2351989426004026">leatherback turtle tracking data</a>.</p>
+<p>It worked and did an accurate job at recreating a complex analysis. But I’m not sure it was worth the effort. I did learn a few handy tricks along the way.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://www.seascapemodels.org/posts/2026-12-01-testing-the-paper2agent-tool/ctmm-homerange.png" class="img-fluid figure-img"></p>
+<figcaption>Map of one leatherback turtle track and home range analysis completed with the R package ctmm</figcaption>
+</figure>
+</div>
+<p>Setting up paper2agent was easy. I just pointed Claude Code to the repo and it did the rest.</p>
+<p>Claude Code then successfully set up the tools that paper2agent instructs it build. In this case the tools run a home range analysis for any dataset, using the R package ctmm. The ctmmtools for agents that paper2agent instructed to build worked (see image).</p>
+<p>But, Claude code could do this anyway, without the paper2agent framework. And paper2agent seemed to take a whole heap longer and use a whole lot more tokens (= more expensive) than when I’ve just asked Claude Code to do the analysis directly.</p>
+<p>The extra cost was it had to build these generic tools, rather than just writing the R code directly.</p>
+<p>My experience is in contrast to the evaluations in the paper2agent paper, which find it saves tokens. I think on the balance of it, the paper2agent framework will have a net benefit if you are repeating a complex workflow over and over for many different datasets. My ‘one-off’ use case is probably not its intended use-case.</p>
+<p>I then read more into the instructions that are part of paper2agent. They ask the LLM to go looking for tutorials on the specific analysis you want to do. A tutorial is already most of the way there towards what you need to generalize any modelling workflow. In fact, ctmm has good tutorials. So this whole thing is not really as magic as it seems.</p>
+<p>If you have a good tutorial, then asking a regular agent ‘make an R function for my dataset to do the work in this tutorial, then loop that over all my turtle tracks’ would probably suffice.</p>
+<p>Another point to make is that my little test was run with Opus 5.5 of the most powerful LLMs available. I suspect paper2agent would be a whole lot more useful for smaller and cheaper LLMs. The biggest LLMs are powerful enough to do complex analyses with few mistakes, whereas smaller LLMs need clearer instructions and stronger guardrails to perform well.</p>
+<p>paper2agent would should smaller models the guardrails they need to work well. In my case, the agent I created with Opus worked well with Haiku, a smaller model.</p>
+<p>One useful thing I did learn from this experiment was the existence of the pymupdf library for Python. It is a super powerful package for turning PDFs into structured text files. It can grab tables, paragraph structure etc…. And it doesn’t require any AI to interpret the PDFs (though it helps have the AI to write the code).</p>
+<p>So overall I think paper2agent is worth investigating if you have a complex data analysis that you need to run for many different data sets that require bespoke handling. The framework would give your agent the guardrails it needs to ensure more reliable results.</p>
+
+
+
+ ]]></description>
+  <category>research-skills</category>
+  <category>rstats</category>
+  <guid>https://www.seascapemodels.org/posts/2026-12-01-testing-the-paper2agent-tool/</guid>
+  <pubDate>Mon, 30 Nov 2026 13:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Environmental modelling in your web browser</title>
   <link>https://www.seascapemodels.org/posts/2026-11-06-environmental-modelling-in-your-web-browser/</link>
@@ -1518,46 +1559,6 @@ font-style: inherit;">600</span>)</span></code></pre></div></div>
   <category>rstats</category>
   <guid>https://www.seascapemodels.org/posts/2026-02-19-keeping-organised-for-publication/</guid>
   <pubDate>Wed, 18 Feb 2026 13:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>LLMs can’t be trusted to do scientific coding accurately, but humans make mistakes too</title>
-  <link>https://www.seascapemodels.org/posts/2026-01-14-LLMs-cant-be-trusted-but-neither-can-humans/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>I often hear the comment that LLMs/generative AI (large language models) can’t be trusted for research tasks.</p>
-<p><img src="https://www.seascapemodels.org/posts/2026-01-14-LLMs-cant-be-trusted-but-neither-can-humans/aislop.jpeg" class="img-fluid"> <strong>Image</strong> Google’s Nano Banana tasked with “Generate an image of a male African researcher holding a balloon that is pulling them up above a tidal wave of AI generated slop that is full of errors. The balloon has a research paper inside of it. Generate the image in the style of a Simpsons cartoon.”</p>
-<p>But this is the wrong way to think about LLMs. <strong>Humans also can’t be trusted</strong> to do scientific research accurately. They make mistakes. That’s why we have systems for review.</p>
-<p>The more important question is: Are LLMs more accurate than humans at completing a given task?</p>
-<p>I actually think LLMs might lead to better scientific coding and statistical analysis.</p>
-<p>A common example of what LLMs get criticised for is writing code or performing statistical analyses. The LLM might hallucinate non-truths, or at least mislead you into thinking the analysis you have done is scientifically accurate.</p>
-<p>The implication is that we should not be using them for particular tasks, like designing statistical models.</p>
-<p>Its right to be skeptical of AI produced output. However, we also need to be skeptical of human produced output. Humans make mistakes as well.</p>
-<p>As scientists peer-review is baked into our culture. But code review is much rarer. We also don’t have many systematic reviews of scientific coding that have quantified the rate of mistakes.</p>
-<p>I suspect that mistakes in scientific coding are more common than we’d like to believe.</p>
-<p>In one (rare) example, <a href="https://www.sciencedirect.com/science/article/pii/S0304380019301085">researchers reviewed population modelling analyses and found mathematical errors were common</a>. One type of error occured in 62% of studies!</p>
-<p>Now I haven’t set an LLM agent the task of doing the equivalent population models to see what its error rate is. However, my tests (which are under review) of agents at quite complicated stats and ecological modelling are showing 80-90% performance at accurately completing the tasks.</p>
-<p>So the LLM agents are potentially doing better than the humans and making fewer mistakes.</p>
-<p>Why I think LLMs might lead to better research is that they give us more time for code review.</p>
-<p>As an ecological modeller I invest a ton of time into writing code, then checking that code works the way I want (and in a mathematically accurate way).</p>
-<p>LLMs are now doing more of the code writing for me. Used effectively, this gives me more time to review the code for accuracy, as well as checking the code is an accurate representation of the scientific theory.</p>
-<p>A human with an LLM partner could choose to: (1) produce crap work faster than pre-LLM, OR (2) produce higher quality work in a similar amount of time to what it took them pre-LLM.</p>
-<p>I’m arguing that we should be aiming to produce the higher quality work. We can do this if we use LLMs to speed up code, then use the extra time for more quality assurance.</p>
-<p>More generally, don’t get fooled by the argument that “genAI makes mistakes, so it can’t be trusted”.</p>
-<p>Its the wrong way to think about the problem, and I think will lead us to being blind-sided by the oncoming flood of research slop created with genAI.</p>
-<p>A better way to think about it is: “genAI and humans both make mistakes, how can we design workflows so that their strengths complement each other and we produce higher quality work”.</p>
-<p>This will give us outcomes that are of higher quality than the pre-LLM world, and hopefully will rise above the huge quantity of AI generated slop that is currently happening.</p>
-
-
-
- ]]></description>
-  <category>rstats</category>
-  <category>genAI</category>
-  <guid>https://www.seascapemodels.org/posts/2026-01-14-LLMs-cant-be-trusted-but-neither-can-humans/</guid>
-  <pubDate>Tue, 13 Jan 2026 13:00:00 GMT</pubDate>
 </item>
 </channel>
 </rss>

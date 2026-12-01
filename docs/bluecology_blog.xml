@@ -10,7 +10,48 @@
 <atom:link href="https://www.seascapemodels.org/bluecology_blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.8.25</generator>
-<lastBuildDate>Wed, 11 Nov 2026 13:00:00 GMT</lastBuildDate>
+<lastBuildDate>Mon, 30 Nov 2026 13:00:00 GMT</lastBuildDate>
+<item>
+  <title>Testing the paper2agent tool</title>
+  <link>https://www.seascapemodels.org/posts/2026-12-01-testing-the-paper2agent-tool/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>I was curious but skeptical when I saw this new <a href="https://github.com/jmiao24/Paper2Agent">paper2agent</a> tool got published in Nature.</p>
+<p>The tool promises to do what it says - turn a peer reviewed paper of your choice into an AI agent. The main application would be data analysis methods papers, where you want to turn a new analysis workflow into a chattable agent.</p>
+<p>I haven’t found it worthwhile to invest time in developing bespoke scientific AI agents. Basically, my experience is that benefits I get from a bespoke data analysis agent are quickly superseded by new innovations in LLMs and generic harnesses like Claude Code.</p>
+<p>But I wanted to know what the fuss for paper2agent was about, it’s published in Nature after all.</p>
+<p>So I gave it a go on replicating an analysis <a href="https://www.sciencedirect.com/science/article/pii/S2351989426004026">leatherback turtle tracking data</a>.</p>
+<p>It worked and did an accurate job at recreating a complex analysis. But I’m not sure it was worth the effort. I did learn a few handy tricks along the way.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://www.seascapemodels.org/posts/2026-12-01-testing-the-paper2agent-tool/ctmm-homerange.png" class="img-fluid figure-img"></p>
+<figcaption>Map of one leatherback turtle track and home range analysis completed with the R package ctmm</figcaption>
+</figure>
+</div>
+<p>Setting up paper2agent was easy. I just pointed Claude Code to the repo and it did the rest.</p>
+<p>Claude Code then successfully set up the tools that paper2agent instructs it build. In this case the tools run a home range analysis for any dataset, using the R package ctmm. The ctmmtools for agents that paper2agent instructed to build worked (see image).</p>
+<p>But, Claude code could do this anyway, without the paper2agent framework. And paper2agent seemed to take a whole heap longer and use a whole lot more tokens (= more expensive) than when I’ve just asked Claude Code to do the analysis directly.</p>
+<p>The extra cost was it had to build these generic tools, rather than just writing the R code directly.</p>
+<p>My experience is in contrast to the evaluations in the paper2agent paper, which find it saves tokens. I think on the balance of it, the paper2agent framework will have a net benefit if you are repeating a complex workflow over and over for many different datasets. My ‘one-off’ use case is probably not its intended use-case.</p>
+<p>I then read more into the instructions that are part of paper2agent. They ask the LLM to go looking for tutorials on the specific analysis you want to do. A tutorial is already most of the way there towards what you need to generalize any modelling workflow. In fact, ctmm has good tutorials. So this whole thing is not really as magic as it seems.</p>
+<p>If you have a good tutorial, then asking a regular agent ‘make an R function for my dataset to do the work in this tutorial, then loop that over all my turtle tracks’ would probably suffice.</p>
+<p>Another point to make is that my little test was run with Opus 5.5 of the most powerful LLMs available. I suspect paper2agent would be a whole lot more useful for smaller and cheaper LLMs. The biggest LLMs are powerful enough to do complex analyses with few mistakes, whereas smaller LLMs need clearer instructions and stronger guardrails to perform well.</p>
+<p>paper2agent would should smaller models the guardrails they need to work well. In my case, the agent I created with Opus worked well with Haiku, a smaller model.</p>
+<p>One useful thing I did learn from this experiment was the existence of the pymupdf library for Python. It is a super powerful package for turning PDFs into structured text files. It can grab tables, paragraph structure etc…. And it doesn’t require any AI to interpret the PDFs (though it helps have the AI to write the code).</p>
+<p>So overall I think paper2agent is worth investigating if you have a complex data analysis that you need to run for many different data sets that require bespoke handling. The framework would give your agent the guardrails it needs to ensure more reliable results.</p>
+
+
+
+ ]]></description>
+  <category>research-skills</category>
+  <category>rstats</category>
+  <guid>https://www.seascapemodels.org/posts/2026-12-01-testing-the-paper2agent-tool/</guid>
+  <pubDate>Mon, 30 Nov 2026 13:00:00 GMT</pubDate>
+</item>
 <item>
   <title>Administration and success</title>
   <link>https://www.seascapemodels.org/posts/2026-11-12-adminstration-and-success/</link>
@@ -1156,33 +1197,6 @@ font-style: inherit;"># fit a model with interaction between x and y</span></spa
  ]]></description>
   <category>rstats</category>
   <guid>https://www.seascapemodels.org/posts/2026-06-25-prediction-vs-fitting/</guid>
-  <pubDate>Wed, 24 Jun 2026 14:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>Making new norms for AI in the workplace</title>
-  <link>https://www.seascapemodels.org/posts/2026-06-25-AI-workplace-norms/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>I recently wrote to a colleague to point out a mistake in an image on an infographic. It wasn’t their mistake, but they had posted the infographic via their science communication site. I also suggested the image was AI generated. My colleague checked with the creator of the infographic and wrote back confirming my suspicions. They asked for advice on how to better manage image content that may or may not be AI generated. Here is my response:</p>
-<p>My approach to AI mistakes or mis-use is to point it out wherever I see it. I think we are living through a cultural shift and the norms for how we do work are changing and not yet settled. As an educator about AI use I see it is my role to try and shape those norms towards appropriate uses.</p>
-<p>So to your question. For the experts you probably want to set some AI use standards, but also it need to be brief (because they are busy).</p>
-<p>One idea might be to include a statement with requests along the lines of “We acknowledge that AI use is part of everyday work now, please ensure accuracy of all facts, images and diagrams.”</p>
-<p>Or ask them to declare AI use to you before sending content.</p>
-<p>Part of the challenge is differentiating inappropriate from appropriate uses. In fact we have no analogue for this, so currently one person’s opinion about that will be very different from another’s.</p>
-<p>I’m fine with making cartoons using AI to communicate science, <a href="https://vitaexmachina.substack.com/p/dont-use-ai-generated-photos-in-scientific">whereas I’d never make a photo</a>. But I’ve have been derided on social media for that, as some people find all AI use insulting.</p>
-<p>For images specifically, if they look factual (e.g.&nbsp;photos or scientific illustrations) then they absolutely need to be verified carefully. Otherwise it might impact scientific credibility. Whereas for a cartoon its less important because they are obviously ’not real’, so long as facts presented in the cartoon are accurate (e.g.&nbsp;numbers, names, locations, directions of arrows).</p>
-<p>So a challenge for you is its quite context dependent when an AI mistake might be ok vs not.</p>
-<p>I’m reminded of former canadian prime minister Steven Harper. He visited the west coast (Pacific coast of Canada) to make a new announcement about salmon conservation. <a href="https://www.cbc.ca/news/politics/salmon-photo-conservatives-harper-atlantic-pacific-1.3201726">But the picture used in his press release was of an Atlantic salmon</a>. The announcement ended up being widely reported for its inaccurate picture that hinted at how people felt about Ottawa’s disengagement with local issues.</p>
-
-
-
- ]]></description>
-  <category>research-skills; genAI</category>
-  <guid>https://www.seascapemodels.org/posts/2026-06-25-AI-workplace-norms/</guid>
   <pubDate>Wed, 24 Jun 2026 14:00:00 GMT</pubDate>
 </item>
 </channel>
