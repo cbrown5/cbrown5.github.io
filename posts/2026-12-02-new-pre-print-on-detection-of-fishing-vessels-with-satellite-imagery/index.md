@@ -11,6 +11,8 @@ The [Global Fishing Watch](https://globalfishingwatch.org/insights/ask-global-fi
 
 Mazen explores how this new technology could aid in monitoring small-scale fisheries, with application to monitoring in the Red Sea. 
 
+![Vessel detections in the Red Sea from the study](red-sea-map.jpeg)
+
 He shows how vessels detections can be filtered to get a better idea of spatial patterns in fishing effort and how the technology can be used to monitor fishing activities inside of marine protected areas. 
 
 [Get the pre-print here]()
