@@ -43,7 +43,7 @@ Leatherback turtles are normally coming down offshore in the East Australia curr
 
 Unusual fish, including damsel fish. Expect observations of warm water fish that are unusual in Tasmania on coastal reefs (check out [Redmap](https://www.redmap.org.au/) to record your sightings).  
 
-I'm going to put my chips on the table and predict a coastal tiger shark sighting this summer as well. According to Redmap they've been seen offshore of St Helens previously. Not surprising as they would cruise south in the warmer offshore waters of the EAC. I'd put good odds (50:50) of one being sighted at Bicheno or south within 2km of the coast, and a moderate odds (20:80) of one being sighted within 2km of the coast Marion Bay or south. 
+I'm going to put my chips on the table and predict a coastal tiger shark sighting this summer as well. According to Redmap they've been seen offshore of St Helens previously. Not surprising as they would cruise south in the warmer offshore waters of the EAC. I'd put good odds (40:60) of one being sighted at Bicheno or south within 2km of the coast, and a moderate odds (20:80) of one being sighted within 2km of the coast Marion Bay or south. 
 
 ## Uncertain
 
