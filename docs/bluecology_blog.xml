@@ -10,7 +10,65 @@
 <atom:link href="https://www.seascapemodels.org/bluecology_blog.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.8.25</generator>
-<lastBuildDate>Tue, 01 Dec 2026 13:00:00 GMT</lastBuildDate>
+<lastBuildDate>Thu, 17 Dec 2026 13:00:00 GMT</lastBuildDate>
+<item>
+  <title>Extreme marine heatwave and its impacts in Tasmania this summer</title>
+  <link>https://www.seascapemodels.org/posts/2026-12-18-extreme-marine-heatwave-and-its-impacts-in-tasmania-this-summer/</link>
+  <description><![CDATA[ 
+
+
+
+
+
+<p>We are due for an <a href="https://www.abc.net.au/news/2026-12-16/bom-adds-temperature-scale-for-tas-marine-warming-forecast/107503570">extreme marine heatwave</a> in south-east Australia this summer.</p>
+<p>Given the strong El Niño, we can also expect terrestrial heatwaves. These will amplify surface water warming, especially in shallow embayments.</p>
+<p>If you observe unusual stressors in Tasmanian waters, you can <a href="https://fishing.tas.gov.au/community/fisheries-management/marine-stressors/report-signs-of-a-marine-stressor-event">report them here</a>.</p>
+<p>So what changes can we expect to see in marine life? I’m just throwing out a few quick predictions here for the summer. We can see how accurate I was next winter!</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="https://www.seascapemodels.org/posts/2026-12-18-extreme-marine-heatwave-and-its-impacts-in-tasmania-this-summer/spotted-handfish.jpeg" class="img-fluid figure-img"></p>
+<figcaption>A spotted handfish, how it will cope this summer is anyone’s guess</figcaption>
+</figure>
+</div>
+<section id="going-down" class="level2">
+<h2 class="anchored" data-anchor-id="going-down">Going down</h2>
+<p>Giant kelp dieback, though that is a regular occurrence in summer regardless. If you live near the last remaining strongholds, then keep an eye on those forests (e.g.&nbsp;at Soldiers point in Blackmans Bay).</p>
+<p>Possibility of extinction of red handfish in the wild. They live in a couple of shallow embayments, so will get a double-whammy of marine and atmospheric heating. Lucky we have a breeding program at IMAS so the species is safe.</p>
+<p>Lobster fisheries. Lobster are held live in wells and warm waters impact their condition. There may also be reduced lobster catches, though its unclear if this is because of direct lobster death or just ‘sluggish’ lobster that aren’t feeding (meaning they will still be there to catch over winter/next year).</p>
+<p>Loss of productivity in farmed salmon. Including, reduced growth, increased diseases and increased requirement for use of antibiotics to keep stock alive. Warm summer conditions put salmon outside their preferred thermal range, this impacts their feed uptake, growth, as well as the spread of disease.</p>
+<p>All our cold water finfish species, like southern rock cod, barracuta and real bastard trumpeter.</p>
+</section>
+<section id="going-up" class="level2">
+<h2 class="anchored" data-anchor-id="going-up">Going up</h2>
+<p>Water sports. Its going to get really warm on the surface. A few years ago we had 21<sup>o</sup>C in the Derwent Estuary (on the surface, colder underneath!). We can expect warmer water this summer.</p>
+<p>More water sports = more rescues and accidents. Stay safe out there, wear a lifejacket if boating/kayaking/SUPping and be prepared!</p>
+<p>Kingfish catches. Now a popular recreational species. Normally only occur for a few months over summer-autumn. We should see a longer season for kingfish. Unfortunately NSW recently declared the stock as overfished. The stock is shared by QLD, NSW, Vic and more recently Tasmania. So urgent work is needed for cross-state management of this species (our size limit is lower than in NSW for instance).</p>
+<p>Likewise, the pink snapper season should also last a long time. We may also see tropical tunas caught offshore.</p>
+<p>Sea turtle observations. We’ve had coastal turtle species (greens, loggerheads olive ridleys) spotted in Bicheno and even the Derwent in previous years. Expect more this year.</p>
+<p>Leatherback turtles are normally coming down offshore in the East Australia current, so observations of them are not unexpected as well. They are more of an offshore species, so don’t expect to see them near the coast, unless you are boating near deep areas.</p>
+<p>Unusual fish, including damsel fish. Expect observations of warm water fish that are unusual in Tasmania on coastal reefs (check out <a href="https://www.redmap.org.au/">Redmap</a> to record your sightings).</p>
+<p>I’m going to put my chips on the table and predict a coastal tiger shark sighting this summer as well. According to Redmap they’ve been seen offshore of St Helens previously. Not surprising as they would cruise south in the warmer offshore waters of the EAC. I’d put good odds (50:50) of one being sighted at Bicheno or south within 2km of the coast, and a moderate odds (20:80) of one being sighted within 2km of the coast Marion Bay or south.</p>
+</section>
+<section id="uncertain" class="level2">
+<h2 class="anchored" data-anchor-id="uncertain">Uncertain</h2>
+<p>There is some evidence that heatwaves cause abalone mortality.</p>
+<p>Ecklonia radiata (‘golden kelp’) dieback? They can dieback in heatwaves, though that has been more often observed in the warmer waters on mainland Australia than in Tasmania’s cooler waters.</p>
+<p>I’m not so sure about spotted handfish and their tolerance to heating. They live mainly in the Derwent Estuary. I was out diving with some the other day, it was unusually warm at 10 metres depth where they live.</p>
+</section>
+<section id="these-are-just-one-persons-predictions" class="level2">
+<h2 class="anchored" data-anchor-id="these-are-just-one-persons-predictions">These are just one person’s predictions</h2>
+<p>I’ll try rope my colleagues into throwing out some predictions too.</p>
+<p>They are just predictions of one scientist. Informed, but predictions all the same. We can review the summer and see how well I’ve done next winter.</p>
+
+
+</section>
+
+ ]]></description>
+  <category>fisheries</category>
+  <category>research</category>
+  <guid>https://www.seascapemodels.org/posts/2026-12-18-extreme-marine-heatwave-and-its-impacts-in-tasmania-this-summer/</guid>
+  <pubDate>Thu, 17 Dec 2026 13:00:00 GMT</pubDate>
+</item>
 <item>
   <title>New pre-print on detection of fishing vessels with satellite imagery</title>
   <link>https://www.seascapemodels.org/posts/2026-12-02-new-pre-print-on-detection-of-fishing-vessels-with-satellite-imagery/</link>
@@ -1154,35 +1212,6 @@ font-style: inherit;"># fit a model with interaction between x and y</span></spa
  ]]></description>
   <category>rstats</category>
   <guid>https://www.seascapemodels.org/posts/2026-06-25-R-workshops-in-brisbane/</guid>
-  <pubDate>Wed, 24 Jun 2026 14:00:00 GMT</pubDate>
-</item>
-<item>
-  <title>You have my trust, but need to work hard to regain it</title>
-  <link>https://www.seascapemodels.org/posts/2026-06-25-you-have-my-trust/</link>
-  <description><![CDATA[ 
-
-
-
-
-
-<p>A mentor once told me “you have my trust, but break it and you will need to prove yourself six times over to win it back”.</p>
-<p>Its a good guide to live by, at least at work. Life is difficult and not very much fun if you don’t trust anyone.</p>
-<p>Most often in a work context I would have to apply this rule when people let you down. Ask for help on something time critical and they don’t deliver.</p>
-<p>These days the rule is seeing new light in the fight against AI slop.</p>
-<p>I hate editing AI slop. It usually goes like this:</p>
-<p>Someone sends you a draft of a manuscript, meeting notes or other internal doc to edit. You start editing it. Partway through you realise your editing a lost cause, vapid, AI written sentences that look polished by say nothing.</p>
-<p>I start deleting whole chunks of text. Then I give up. I’ve just wasted 30 minutes or more of your precious time fixing someone else’s slop.</p>
-<p>Every time that happens I feel like a little piece of my soul dies.</p>
-<p>If you don’t think its possible to separate AI from human writing, check out this <a href="https://arxiv.org/abs/2604.03136">recent pre-print</a>. This analysis of over 60,000 human and AI written stories shows quantitatively that AI stories inhabit a unique set of narrative and style choices. They show you can pick AI written fiction with about 90% accuracy.</p>
-<p>I’m not against AI augmented writing. But there’s a fine line between having AI improve your writing versus letting it do too much and deviating into slop.</p>
-<p>I see too many cases of people being too rushed, or busy or just lazy and overusing AI to do their hard work. Then passing that off to collaborators to fix.</p>
-<p>So all new collaborators, colleagues and students get my trust. I’ll edit their work. If the trust is broken though, I’ll need to read six new revisions before I’ll engage with editing again.</p>
-
-
-
- ]]></description>
-  <category>research-skills; genAI</category>
-  <guid>https://www.seascapemodels.org/posts/2026-06-25-you-have-my-trust/</guid>
   <pubDate>Wed, 24 Jun 2026 14:00:00 GMT</pubDate>
 </item>
 </channel>
